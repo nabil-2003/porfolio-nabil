@@ -24,9 +24,11 @@ export const FOCUS_LINES = [
 ]
 
 export const PROJECT_LINES = [
-  '[01] Terminal Portfolio - command-line personal site with keyboard-first navigation.',
-  '[02] Launchpad Analytics - cohort metrics suite with investor-ready dashboards.',
-  '[03] Atlas API Toolkit - policy-driven rollout guardrails for modern APIs.',
+  '[01] Project Manager — cross-platform workspace with real-time collaboration and analytics.',
+  '[02] BuildYourBody — AI-driven fitness companion with adaptive workouts and nutrition plans.',
+  '[03] Smart Agriculture Monitoring — IoT telemetry and alerting for precision farming operations.',
+  '[04] Clothing Store — modern e-commerce storefront with curated collections and secure checkout.',
+  '[05] Planless Dashboard — delivery intelligence that surfaces squad throughput and roadmap drift.',
 ]
 
 export const GITHUB_LINKS = [
